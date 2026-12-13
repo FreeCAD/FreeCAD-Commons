@@ -1,15 +1,18 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!-- SPDX-License-Identifier: LGPL-2.1-or-later -->
 <package format="1" xmlns="https://wiki.freecad.org/Package_Metadata">
   <name>FreeCAD Commons</name>
-  <description>Community registry of content providers: machines, tools, workholding, materials, fasteners, BIM objects and other shared assets.</description>
+  <description>Registry of community-maintained assets</description>
   <version>0.1.0</version>
   <date>2026-12-12</date>
-  <maintainer email="shopinthewoods@gmail.com">sliptonic</maintainer>
+  <maintainer email="billy@ivdc.com">Billy Huddleston</maintainer>
   <license file="LICENSE">LGPL-2.1-or-later</license>
   <url type="repository" branch="main">https://github.com/FreeCAD/FreeCAD-Commons</url>
   <url type="bugtracker">https://github.com/FreeCAD/FreeCAD-Commons/issues</url>
   <url type="readme">https://github.com/FreeCAD/FreeCAD-Commons/blob/main/README.md</url>
-  <freecadmin>27.1.0</freecadmin>
+  <freecadmin>26.3.0</freecadmin>
+  <pythonmin>3.11</pythonmin>
+  <icon>Resources/Icons/FreeCAD.svg</icon>
   <tag>library</tag>
   <tag>registry</tag>
   <tag>content</tag>

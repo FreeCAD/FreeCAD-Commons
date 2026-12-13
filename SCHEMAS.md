@@ -29,7 +29,8 @@ All schemas use these keys:
 | Key | Required | Meaning |
 | --- | --- | --- |
 | `repository` | Yes | HTTPS URL of the source repository |
-| `branch` | Yes | Branch to use, for example `stable` |
+| `branch` | Yes | Default branch, for example `Stable` |
+| `branches` | No | Branches that the user can select, for example `["Stable", "Latest"]`. Must contain `branch` |
 | `license` | Yes | SPDX identifier of the asset license, or a list of identifiers |
 | `path` | No | Subdirectory in the repository that contains the assets |
 | `index` | No | Path to the manifest file, relative to the repository root. Required when `license` is a list |

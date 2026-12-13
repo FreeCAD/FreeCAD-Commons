@@ -70,6 +70,12 @@ def validate_record(path: Path, record: object, policy: dict) -> list[str]:
         err(f"{path}: data.repository must be an https URL")
     if not isinstance(data.get("branch"), str) or not data.get("branch"):
         err(f"{path}: data.branch is required")
+    branches = data.get("branches")
+    if branches is not None:
+        if not isinstance(branches, list) or not all(isinstance(b, str) and b for b in branches):
+            err(f"{path}: data.branches must be a list of branch names")
+        elif data.get("branch") not in branches:
+            err(f"{path}: data.branch must be one of data.branches")
     if "path" in data and (not isinstance(data["path"], str) or data["path"].startswith(("/", ".."))):
         err(f"{path}: data.path must be a relative path in the repository")
 

@@ -96,6 +96,13 @@ class ValidateTests(unittest.TestCase):
         rec["data"]["index"] = "index.json"
         self.assertEqual(self.check(rec), [])
 
+    def test_branches(self):
+        rec = json.loads(json.dumps(GOOD))
+        rec["data"]["branches"] = ["Stable", "Latest"]
+        self.assertTrue(self.check(rec))  # branch "main" is not in the list
+        rec["data"]["branch"] = "Stable"
+        self.assertEqual(self.check(rec), [])
+
     def test_unknown_schema(self):
         rec = dict(GOOD, schema="freecad:unknown")
         self.assertTrue(self.check(rec))
