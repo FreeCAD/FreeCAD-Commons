@@ -89,6 +89,13 @@ class ValidateTests(unittest.TestCase):
         rec["data"]["license"] = "LGPL-2.1-or-later"
         self.assertEqual(self.check(rec), [])
 
+    def test_license_list_needs_index(self):
+        rec = json.loads(json.dumps(GOOD))
+        rec["data"]["license"] = ["CC-BY-SA-4.0", "CC-BY-3.0"]
+        self.assertTrue(self.check(rec))
+        rec["data"]["index"] = "index.json"
+        self.assertEqual(self.check(rec), [])
+
     def test_unknown_schema(self):
         rec = dict(GOOD, schema="freecad:unknown")
         self.assertTrue(self.check(rec))

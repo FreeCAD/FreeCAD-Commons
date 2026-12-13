@@ -1,5 +1,5 @@
 {
-  "_comment": "Approved schema URNs. Add a schema with a PR that also updates SCHEMAS.md.",
+  "_comment": "DRAFT. Approved schema URNs and licenses. Only freecad:cam:workholding:library and freecad:part:library come from FreeCAD PR #33933; the rest are proposed. Change with a PR that also updates SCHEMAS.md.",
   "schemas": {
     "freecad:cam:machine:library": "CNC machine definitions and models",
     "freecad:cam:postprocessor:library": "Post processors (executable; stricter review)",
@@ -13,8 +13,23 @@
     "freecad:techdraw:template:library": "TechDraw templates and symbols"
   },
   "licenses": {
-    "data": ["CC-BY-SA-4.0", "CC-BY-4.0", "CC0-1.0"],
-    "code": ["LGPL-2.1-or-later", "LGPL-2.1-only", "MIT", "BSD-3-Clause", "Apache-2.0"]
+    "data": [
+      "CC-BY-SA-4.0",
+      "CC-BY-4.0",
+      "CC-BY-3.0",
+      "CC0-1.0",
+      "LGPL-2.0-or-later",
+      "LGPL-2.1-or-later"
+    ],
+    "code": [
+      "LGPL-2.1-or-later",
+      "LGPL-2.1-only",
+      "MIT",
+      "BSD-3-Clause",
+      "Apache-2.0"
+    ]
   },
-  "executable_schemas": ["freecad:cam:postprocessor:library"]
+  "executable_schemas": [
+    "freecad:cam:postprocessor:library"
+  ]
 }

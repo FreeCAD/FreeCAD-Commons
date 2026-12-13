@@ -75,8 +75,12 @@ def validate_record(path: Path, record: object, policy: dict) -> list[str]:
 
     lic = data.get("license")
     kind = "code" if schema in policy.get("executable_schemas", []) else "data"
-    if lic not in policy["licenses"][kind]:
-        err(f"{path}: data.license {lic!r} is not allowed for {kind}; use one of {policy['licenses'][kind]}")
+    allowed = policy["licenses"][kind]
+    lics = lic if isinstance(lic, list) else [lic]
+    if not lics or any(item not in allowed for item in lics):
+        err(f"{path}: data.license {lic!r} is not allowed for {kind}; use one or a list of {allowed}")
+    if isinstance(lic, list) and len(lic) > 1 and not data.get("index"):
+        err(f"{path}: a source with more than one license needs data.index (per-item licenses)")
     return errors
 
 

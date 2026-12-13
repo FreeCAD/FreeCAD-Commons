@@ -1,0 +1,28 @@
+{
+  "schema": "freecad:material:library",
+  "name": "Supplemental-Materials",
+  "label": "Supplemental Materials",
+  "tags": [
+    "material",
+    "physical",
+    "machining"
+  ],
+  "maintainer": {
+    "name": "DavesRocketShop",
+    "contact": "https://github.com/FreeCAD/Supplemental-Materials/issues"
+  },
+  "data": {
+    "repository": "https://github.com/FreeCAD/Supplemental-Materials",
+    "branch": "Latest",
+    "index": "index.json",
+    "materials": "freecad/Supplemental_Materials/Resources/Materials",
+    "models": "freecad/Supplemental_Materials/Resources/Models",
+    "module": "Supplemental-Materials",
+    "license": [
+      "CC-BY-SA-4.0",
+      "CC-BY-3.0",
+      "LGPL-2.0-or-later",
+      "LGPL-2.1-or-later"
+    ]
+  }
+}
